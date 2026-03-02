@@ -1,0 +1,11 @@
+# Sensitive Information
+.env
+
+# Dependencies
+node_modules/
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/

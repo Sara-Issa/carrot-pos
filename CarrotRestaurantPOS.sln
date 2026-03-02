@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarrotRestaurantPOS", "CarrotRestaurantPOS.csproj", "{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B73F2753-E1CB-4AE8-BFF2-E1645494C3ED}
+	EndGlobalSection
+EndGlobal

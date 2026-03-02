@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\usercontrols\\homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:usercontrols\\homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\usercontrols\\homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:usercontrols\\homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\forms\\splashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:forms\\splashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\usercontrols\\menucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:usercontrols\\menucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\usercontrols\\menucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:usercontrols\\menucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\usercontrols\\styled\\roundedpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:usercontrols\\styled\\roundedpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|c:\\users\\user\\source\\repos\\carrotrestaurantpos\\usercontrols\\styled\\roundedpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A7B2A4-6AFC-4EA4-8B2D-E5869FE62EEF}|CarrotRestaurantPOS.csproj|solutionrelative:usercontrols\\styled\\roundedpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuControl.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\MenuControl.cs",
+              "RelativeDocumentMoniker": "UserControls\\MenuControl.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\MenuControl.cs",
+              "RelativeToolTip": "UserControls\\MenuControl.cs",
+              "ViewState": "AgIAAC4CAAAAAAAAAAAgwNYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:42:46.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\MenuControl.cs",
+              "RelativeDocumentMoniker": "UserControls\\MenuControl.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\MenuControl.cs [Design]",
+              "RelativeToolTip": "UserControls\\MenuControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:42:35.017Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoundedPanel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\Styled\\RoundedPanel.cs",
+              "RelativeDocumentMoniker": "UserControls\\Styled\\RoundedPanel.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\Styled\\RoundedPanel.cs [Design]",
+              "RelativeToolTip": "UserControls\\Styled\\RoundedPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:38:16.839Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoundedPanel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\Styled\\RoundedPanel.cs",
+              "RelativeDocumentMoniker": "UserControls\\Styled\\RoundedPanel.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\Styled\\RoundedPanel.cs",
+              "RelativeToolTip": "UserControls\\Styled\\RoundedPanel.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAiwGQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:38:13.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SplashScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\Forms\\SplashScreen.cs",
+              "RelativeDocumentMoniker": "Forms\\SplashScreen.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\Forms\\SplashScreen.cs [Design]",
+              "RelativeToolTip": "Forms\\SplashScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:37:18.815Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeControl.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\HomeControl.cs",
+              "RelativeDocumentMoniker": "UserControls\\HomeControl.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\HomeControl.cs",
+              "RelativeToolTip": "UserControls\\HomeControl.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAIwBIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:14:57.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\HomeControl.cs",
+              "RelativeDocumentMoniker": "UserControls\\HomeControl.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CarrotRestaurantPOS\\UserControls\\HomeControl.cs [Design]",
+              "RelativeToolTip": "UserControls\\HomeControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:14:42.305Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
